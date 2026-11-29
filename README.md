@@ -28,6 +28,6 @@ Obre `http://localhost:8000`.
 
 ## Decisions
 
-Les reserves comparteixen el mateix comportament a `Llibre` i `DVD`, perquè només aquestes dues classes implementen `Reservable`. La biblioteca es guarda a la sessió i les dates antigues del generador permeten provar les multes. No s'inclou `vendor/`; Composer el genera a partir del PSR-4 de `composer.json`.
+Les reserves comparteixen el mateix comportament a `Llibre` i `DVD`, perquè només aquestes dues classes implementen `Reservable`. Des del detall d'un material disponible es pot prestar-lo o reservar-lo, i es pot provar l'excepció d'una revista. La biblioteca es guarda a la sessió i les dates antigues del generador permeten provar les multes. No s'inclou `vendor/`; Composer el genera a partir del PSR-4 de `composer.json`.
 
-Enllaç al vídeo: pendent d'afegir.
+Enllaç al vídeo: https://youtu.be/7KkcpU9D75c
